@@ -8,7 +8,7 @@ exclude:
   - "*.md"
   - "*.py"
   - "__pycache__/"
-  # Build tools (e.g. tools/make_og_card.py, which draws og-card-2026-10.png,
+  # Build tools (e.g. tools/make_og_card.py, which draws og-card-2026-12.png,
   # favicon.ico and apple-touch-icon.png) stay in the repo but are not served.
   - "tools/"
   # Frozen build inputs for the BANR memos: the build scripts read these from the

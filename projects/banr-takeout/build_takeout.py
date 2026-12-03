@@ -573,7 +573,7 @@ def build_memo(banr, scenarios):
     story.append(Spacer(1, 6))
     story.append(Paragraph(
         f"<b>Analyst:</b> Isaac Lefohn  |  <b>Date:</b> {banr['memo_date']}  |  "
-        f"Oregon State University, B.S. Finance (expected December 2027)", small))
+        f"Oregon State University, B.S. Finance (expected March 2028)", small))
     if banr.get("revision_note"):
         story.append(Paragraph(f"<i>{escape(banr['revision_note'])}</i>", small))
     story.append(Paragraph(

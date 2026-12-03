@@ -491,7 +491,7 @@ def build_memo(inputs):
     story.append(Paragraph(
         f"<b>Analyst:</b> Isaac Lefohn &nbsp;&nbsp;|&nbsp;&nbsp; "
         f"<b>Date:</b> {inputs['memo_date']} &nbsp;&nbsp;|&nbsp;&nbsp; "
-        f"Oregon State University, B.S. Finance (expected December 2027)", small))
+        f"Oregon State University, B.S. Finance (expected March 2028)", small))
     if inputs.get("revision_note"):
         story.append(Paragraph(f"<i>{escape(inputs['revision_note'])}</i>", small))
     story.append(Paragraph(

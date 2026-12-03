@@ -2,7 +2,7 @@
 """Draw the site's link-preview card and icons (October 2026 "Ledger" look).
 
 Outputs (written to the repo root unless --out-dir is given):
-  og-card-2026-10.png   1200x630 navy card used by og:image / twitter:image
+  og-card-2026-12.png   1200x630 navy card used by og:image / twitter:image
   favicon.ico           16, 32 and 48 px
   apple-touch-icon.png  180x180
 
@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 # Copy (no em dashes; keep in step with the hero, the footer and og:image:alt)
 NAME = "Isaac Lefohn"
-CREDENTIAL = "B.S. Finance · Oregon State University · Expected Dec 2027"
+CREDENTIAL = "B.S. Finance · Oregon State University · Expected Mar 2028"
 ASK = "Seeking a Summer 2027 finance internship, especially in wealth and asset management"
 DOMAIN = "isaaclefohn.com"
 
@@ -147,7 +147,7 @@ def main():
     ap.add_argument("--og-only", action="store_true", help="skip favicon.ico and apple-touch-icon.png")
     args = ap.parse_args()
 
-    card = make_og_card(os.path.join(args.out_dir, "og-card-2026-10.png"))
+    card = make_og_card(os.path.join(args.out_dir, "og-card-2026-12.png"))
     size = os.path.getsize(card)
     assert size < 200_000, f"og card is {size} bytes; must stay under 200KB"
     print(f"{card}: {Image.open(card).size[0]}x{Image.open(card).size[1]}, {size:,} bytes")
